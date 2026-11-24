@@ -51,9 +51,6 @@
 <img  width="500" alt="공경진 동상" src="https://github.com/user-attachments/assets/cae273e8-93ca-44a4-91a8-00f2736f320d" />
 </details>
 
-<details> 
-  <summary>[2025.08.02.] 2025 Techeer Summer Bootcamp (11팀 참가) <strong>우수상</strong> </summary>
-</details>
 
 <h3> Research & Publications </h3>
 <hr>
